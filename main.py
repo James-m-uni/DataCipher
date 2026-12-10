@@ -4,13 +4,15 @@ from tkinter.constants import ACTIVE
 
 from Ciphers import timeCipher
 from Ciphers import letterCipher
+from Ciphers import hardwareCipher
 
 root = tk.Tk()
 
 timeCipher = timeCipher.timeCipher()
 letterCipher = letterCipher.letterCipher()
+hardwareCipher = hardwareCipher.hardwareCipher()
 
-cipherTypes = [timeCipher, letterCipher]
+cipherTypes = [timeCipher, letterCipher, hardwareCipher]
 
 root.title("Cipher")
 welcome = tk.Label(root, text="Welcome to Cipher. Select a cipher option, enter your text then press encode or decode.")
