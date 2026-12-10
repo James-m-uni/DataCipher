@@ -39,3 +39,14 @@ the key character is turned into the ascii numerical equivalent and is multiplie
 #### What are the disadvantages of this cipher?
 - Since the cipher key is chosen by the user, over time the user(s) may choose the same key for each message which if found will compromise every intercepted encoded message.
 - Suffers from the same issue as the time cipher where the encryption process remains the same throughout the message so repeating characters can be picked out as corresponding to the same letter.
+
+### Hardware cipher
+This cipher encrypts the text depending on the nuber of cores the host computer has. It also uses an incrementing counter which is added into the encryption calculation with further obfuscates the message.
+
+#### What are the advantages of this cipher?
+- Since this cipher uses an incrementing counter, it makes it harder to look for repeating letters which can help with decryption.
+- Since this cipher also depends on the hardware of the host machine, it makes it harder to decrypt on a computer that does not match the number of cores as the computer used for the encryption
+
+#### What are the disadvantages of this cipher?
+- Decryption on a computer matching the specifications of the computer used to encrypt the message is easier
+- Since the operations done to create the encrypted message are not particularly complex, it is not the most complex cipher to crack
